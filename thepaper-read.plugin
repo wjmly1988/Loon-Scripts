@@ -1,6 +1,0 @@
-#!name=澎湃早晚报已读标记（测试）
-#!desc=记录早晚报详情加载状态，尝试将已读标题变灰。需配置实际脚本URL。
-[Script]
-http-response ^https:\/\/app\.thepaper\.cn\/appapi\/contentapi\/app\/menews\/(getMeDetails|morningEveningCalendar)(\?|$) script-path=https://raw.githubusercontent.com/wjmly1988/thepaper/refs/heads/main/thepaper-read.js, requires-body=true, timeout=10, tag=澎湃早晚报已读
-[MITM]
-hostname = app.thepaper.cn
