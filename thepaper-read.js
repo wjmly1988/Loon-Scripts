@@ -2,7 +2,7 @@
 // 适用于 Loon
 // 自动保存已读状态，尝试修改标题颜色
 
-const MODE = "html";
+const MODE = "prefix";
 const READ_COLOR = "#AAAAAA";
 const STORE_KEY = "thepaper_read_nodes";
 
