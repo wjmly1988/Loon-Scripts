@@ -1,5 +1,5 @@
-#!name=S1Fun 去发帖回帖小尾巴 v3.0
-#!desc=绝对路径及诊断日志版
+#!name=S1Fun 去发帖回帖小尾巴 v4.0
+#!desc=静默版，去除发帖及回帖小尾巴
 [Script]
 http-request ^https?://(?:www\.)?stage1st\.com/2b/api/mobile/index\.php(?:\?|$) script-path=https://raw.githubusercontent.com/wjmly1988/Loon-Scripts/refs/heads/main/s1fun-no-tail.js, requires-body=true, max-size=0, timeout=10, tag=S1Fun去尾巴
 [MITM]
