@@ -1,0 +1,8 @@
+#!name=S1Fun 去发帖回帖小尾巴
+#!desc=移除 S1Fun 发帖及回帖时自动附加的客户端签名
+
+[Script]
+http-request ^https:\/\/stage1st\.com\/2b\/api\/mobile\/index\.php\?(?:[^#]*&)?module=(?:sendreply|newthread)(?:&|$) script-path=s1fun-no-tail.js, requires-body=true, timeout=10, tag=S1Fun去尾巴
+
+[MITM]
+hostname = stage1st.com
